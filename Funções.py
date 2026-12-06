@@ -33,7 +33,7 @@ def tipo_de_carga():
 
 def curva_da_carga(carga):
     ''' Curva do disjuntor'''
-    carga = carga.lower()
+    carga = carga.lower().strip()
 
     if carga in ['iluminacao','iluminação','resistiva']:
         curvatura = 'Curva B'
@@ -106,3 +106,4 @@ BITOLA_MINIMA = {
     'Resistiva': 2.5,
     'Indutiva': 2.5,
 }
+
